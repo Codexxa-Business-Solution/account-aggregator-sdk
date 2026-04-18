@@ -1,0 +1,14 @@
+{
+  "name": "@codexxa/account-aggregator-sdk",
+  "version": "1.0.0",
+  "description": "India Account Aggregator (AA) Framework SDK - FIP/FIU integration, Sahamati certified, RBI compliant consent-driven financial data sharing",
+  "keywords": ["account-aggregator", "AA", "sahamati", "FIP", "FIU", "consent", "RBI", "financial-data", "data-sharing", "india", "banking", "codexxa"],
+  "homepage": "https://codexxa.in/fintech",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/account-aggregator-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/aa/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": ["numpy>=1.26.0", "pydantic>=2.5.0", "cryptography>=41.0.0"],
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/account-aggregator-sdk"}
+}
